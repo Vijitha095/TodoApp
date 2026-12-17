@@ -16,12 +16,12 @@ POST http://127.0.0.1:8000/login
 Content-Type: application/json
 
 {
-    "username":"manu@123",
-    "password":"manu@123"
+    "username":"vijitha",
+    "password":"password"
 }
 
 ###
-@token=16b27d2649b83bf934fdc379103cd9aaa6cdf53a
+@token=3648ce0cb958f0b77fe29808686eca9ab77df75f
 
 # api call for todo create
 ###
